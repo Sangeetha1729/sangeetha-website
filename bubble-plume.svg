@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="t d">
+  <title id="t">Bubble plume barrier in a river</title>
+  <desc id="d">Illustration: air bubbles rise from a diffuser on the riverbed, forming a curtain across the flow. A carp swimming upstream turns away from the bubble curtain. A computational mesh with velocity arrows overlays part of the water.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4efe6"/><stop offset="1" stop-color="#e9efe9"/></linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5f9aa3"/><stop offset=".55" stop-color="#2f6f78"/><stop offset="1" stop-color="#1c4b54"/></linearGradient>
+    <linearGradient id="bed" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a88d63"/><stop offset="1" stop-color="#6e5a3c"/></linearGradient>
+    <radialGradient id="bub" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset=".6" stop-color="#d9f0f2" stop-opacity=".55"/><stop offset="1" stop-color="#bfe3e7" stop-opacity=".25"/></radialGradient>
+    <linearGradient id="plume" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#e8f7f8" stop-opacity=".55"/><stop offset="1" stop-color="#e8f7f8" stop-opacity=".12"/></linearGradient>
+    <clipPath id="waterclip"><path d="M0 170 C150 160 300 182 450 172 S750 160 900 172 S1100 182 1200 168 V520 H0Z"/></clipPath>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ffffff"/></marker>
+    <marker id="arrd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f3c48c"/></marker>
+  </defs>
+
+  <rect width="1200" height="620" fill="url(#sky)"/>
+  <!-- far bank -->
+  <path d="M0 150 C200 120 380 140 560 128 S900 110 1200 132 V180 H0Z" fill="#9cbf9a"/>
+  <path d="M0 162 C220 145 420 160 620 150 S960 140 1200 152 V185 H0Z" fill="#6f9c78"/>
+
+  <!-- water -->
+  <path d="M0 170 C150 160 300 182 450 172 S750 160 900 172 S1100 182 1200 168 V520 H0Z" fill="url(#water)"/>
+
+  <g clip-path="url(#waterclip)">
+    <!-- CFD mesh overlay (left/downstream half) -->
+    <g stroke="#ffffff" stroke-opacity=".13" stroke-width="1">
+      <path d="M40 160V520M90 160V520M140 160V520M190 160V520M240 160V520M290 160V520M340 160V520M390 160V520M440 160V520M490 160V520"/>
+      <path d="M0 210H520M0 250H520M0 290H520M0 330H520M0 370H520M0 410H520M0 450H520M0 490H520"/>
+    </g>
+    <!-- velocity vectors bending around plume -->
+    <g stroke="#f3c48c" stroke-width="2" marker-end="url(#arrd)" opacity=".9">
+      <path d="M60 230h34"/><path d="M160 230h36"/><path d="M260 228h38"/><path d="M360 222l40 -4"/><path d="M450 214l30 -14"/>
+      <path d="M60 310h30"/><path d="M160 310h32"/><path d="M260 310h34"/><path d="M360 306h36"/><path d="M450 296l30 -8"/>
+      <path d="M60 390h26"/><path d="M160 390h28"/><path d="M260 392h30"/><path d="M360 394h32"/><path d="M450 396l32 4"/>
+      <path d="M60 470h20"/><path d="M160 470h22"/><path d="M260 470h24"/><path d="M360 468h26"/>
+    </g>
+
+    <!-- bubble plume column -->
+    <path d="M560 505 C548 420 520 320 492 200 L668 200 C640 320 612 420 600 505Z" fill="url(#plume)"/>
+    <g fill="url(#bub)" stroke="#ffffff" stroke-opacity=".6" stroke-width="1">
+      <circle cx="575" cy="490" r="5"/><circle cx="586" cy="472" r="6"/><circle cx="568" cy="458" r="5"/><circle cx="592" cy="440" r="7"/>
+      <circle cx="560" cy="425" r="6"/><circle cx="580" cy="410" r="8"/><circle cx="600" cy="392" r="6"/><circle cx="553" cy="385" r="7"/>
+      <circle cx="575" cy="365" r="9"/><circle cx="607" cy="350" r="7"/><circle cx="545" cy="342" r="8"/><circle cx="590" cy="326" r="10"/>
+      <circle cx="530" cy="310" r="8"/><circle cx="620" cy="300" r="9"/><circle cx="560" cy="292" r="11"/><circle cx="600" cy="272" r="8"/>
+      <circle cx="520" cy="268" r="10"/><circle cx="640" cy="258" r="10"/><circle cx="572" cy="246" r="12"/><circle cx="615" cy="228" r="9"/>
+      <circle cx="530" cy="226" r="9"/><circle cx="655" cy="214" r="8"/><circle cx="505" cy="205" r="8"/><circle cx="585" cy="205" r="10"/>
+      <circle cx="548" cy="470" r="3"/><circle cx="602" cy="456" r="3"/><circle cx="540" cy="405" r="4"/><circle cx="618" cy="378" r="4"/>
+      <circle cx="635" cy="320" r="5"/><circle cx="512" cy="330" r="5"/><circle cx="660" cy="280" r="5"/><circle cx="500" cy="250" r="5"/>
+    </g>
+    <!-- surface boil -->
+    <path d="M470 178 C510 160 540 190 580 170 S650 160 690 178" fill="none" stroke="#e8f7f8" stroke-width="3" opacity=".7"/>
+
+    <!-- flow arrows upstream side (right) -->
+    <g stroke="#ffffff" stroke-width="3" marker-end="url(#arr)" opacity=".75" fill="none">
+      <path d="M1150 250 h-90" transform="scale(-1 1) translate(-2210 0)"/>
+      <path d="M1150 340 h-90" transform="scale(-1 1) translate(-2210 0)"/>
+    </g>
+
+    <!-- carp turning away -->
+    <g transform="translate(790 410)">
+      <path d="M0 0 C30 -26 95 -28 130 -6 C140 0 140 8 130 14 C95 34 30 32 0 6 L-26 -18 L-20 3 L-28 26 Z" fill="#c9a24a"/>
+      <path d="M0 0 C30 -26 95 -28 130 -6 C112 -18 60 -22 20 -6Z" fill="#e2c272" opacity=".8"/>
+      <circle cx="116" cy="-2" r="3.5" fill="#2a2420"/>
+      <path d="M60 -20 C70 -36 90 -36 96 -22" fill="#b68e3c"/>
+      <path d="M78 14 C84 24 96 26 100 18" fill="#b68e3c"/>
+      <path d="M126 4 q8 2 12 8" stroke="#8c6a2a" stroke-width="2" fill="none"/>
+    </g>
+    <!-- turn-back path -->
+    <path d="M700 330 C660 380 680 450 750 455" fill="none" stroke="#f3c48c" stroke-width="2.5" stroke-dasharray="7 7" marker-end="url(#arrd)"/>
+    <g transform="translate(1010 290) scale(-.6 .6)" opacity=".85">
+      <path d="M0 0 C30 -26 95 -28 130 -6 C140 0 140 8 130 14 C95 34 30 32 0 6 L-26 -18 L-20 3 L-28 26 Z" fill="#b8923f"/>
+      <circle cx="116" cy="-2" r="4" fill="#2a2420"/>
+    </g>
+  </g>
+
+  <!-- riverbed + diffuser -->
+  <path d="M0 505 C200 498 400 512 600 504 S1000 498 1200 508 V620 H0Z" fill="url(#bed)"/>
+  <g fill="#8a7550" opacity=".7"><ellipse cx="120" cy="540" rx="14" ry="6"/><ellipse cx="330" cy="560" rx="10" ry="5"/><ellipse cx="820" cy="548" rx="16" ry="6"/><ellipse cx="1060" cy="570" rx="12" ry="5"/></g>
+  <rect x="520" y="500" width="120" height="12" rx="6" fill="#3a3a3a"/>
+  <g fill="#8fd3db"><circle cx="540" cy="500" r="2.5"/><circle cx="565" cy="500" r="2.5"/><circle cx="590" cy="500" r="2.5"/><circle cx="615" cy="500" r="2.5"/></g>
+  <path d="M640 506 C760 506 800 560 900 560 H1200" fill="none" stroke="#3a3a3a" stroke-width="5"/>
+
+  <!-- labels -->
+  <g font-family="'Source Sans 3','Segoe UI',sans-serif" font-size="20" fill="#1d2624">
+    <text x="610" y="598" text-anchor="middle" fill="#fbfaf7" font-weight="700">air diffuser on the riverbed</text>
+  </g>
+  <g font-family="'Source Sans 3','Segoe UI',sans-serif" font-size="19" font-weight="700" fill="#ffffff">
+    <text x="1180" y="226" text-anchor="end">river flow</text>
+    <text x="590" y="150" text-anchor="middle" fill="#1d2624">bubble plume</text>
+    <text x="900" y="252" fill="#f8e2c2" text-anchor="middle">carp swimming upstream</text>
+    <text x="800" y="480" fill="#f8e2c2">… turn back at the curtain</text>
+    <text x="24" y="200" fill="#f8e2c2">CFD mesh &amp; velocity field</text>
+  </g>
+</svg>
