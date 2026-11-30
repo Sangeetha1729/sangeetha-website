@@ -9,12 +9,12 @@
   <meta property="og:title" content="Research | Sangeetha Sampath">
   <meta property="og:description" content="Research by Sangeetha Sampath: soil moisture modelling for landslide forecasting, COVID-19 model analysis, wave energy harvesting, river bathymetry, fire spread and contaminant transport modelling.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/img/orp4-sm.jpg">
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <meta property="og:image" content="orp4-sm.jpg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -28,7 +28,7 @@
         <li><a href="index.html">Home</a></li>
         <li><a href="research.html" aria-current="page">Research</a></li>
         <li><a href="publications.html">Publications &amp; Talks</a></li>
-        <li><a href="imp/index.html">Innovative Math Program</a></li>
+        <li><a href="imp.html">Innovative Math Program</a></li>
         <li><a href="blog.html">Blog</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="contact.html">Contact</a></li>
@@ -55,7 +55,7 @@
           <p class="muted">This builds on my experience with river flow modelling: the Saint-Venant equations, finite volume methods and the Roe solver from my <button class="linkish" data-open="landslide">MSc thesis</button> and <button class="linkish" data-open="bathymetry">river bathymetry</button> work.</p>
         </div>
         <figure class="up-fig">
-          <button class="zoom" data-full="assets/img/bubble-plume.svg" data-caption="Illustration: a bubble plume barrier in a river. Air from a diffuser on the riverbed rises as a curtain; carp swimming upstream turn back. My research will model this flow with CFD." aria-label="Enlarge illustration"><img src="assets/img/bubble-plume.svg" alt="Illustration of a bubble plume barrier in a river, with carp turning back"></button>
+          <button class="zoom" data-full="bubble-plume.svg" data-caption="Illustration: a bubble plume barrier in a river. Air from a diffuser on the riverbed rises as a curtain; carp swimming upstream turn back. My research will model this flow with CFD." aria-label="Enlarge illustration"><img src="bubble-plume.svg" alt="Illustration of a bubble plume barrier in a river, with carp turning back"></button>
           <figcaption>Illustration of a bubble plume barrier in a river, the flow my research will model.</figcaption>
         </figure>
       </div>
@@ -89,15 +89,15 @@
       <p class="muted">Industry and study group projects</p>
       <div class="grid grid-auto" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr))">
           <button class="card" data-open="wave-energy" aria-haspopup="dialog">
-            <div class="media"><img src="assets/img/optimisation.png" alt="" loading="lazy" style="object-fit:contain;background:#fff"></div>
+            <div class="media"><img src="optimisation.png" alt="" loading="lazy" style="object-fit:contain;background:#fff"></div>
             <div class="body"><span class="tag">ESGI180 · University of Birmingham · 2024</span><h3>Wave Energy Harvesting</h3><p>Clean energy from ocean waves</p><span class="more">Read more →</span></div>
           </button>
           <button class="card" data-open="bathymetry" aria-haspopup="dialog">
-            <div class="media"><img src="assets/img/irp.png" alt="" loading="lazy" style="object-fit:contain;background:#fff"></div>
+            <div class="media"><img src="irp.png" alt="" loading="lazy" style="object-fit:contain;background:#fff"></div>
             <div class="body"><span class="tag">SAMBa · 2024</span><h3>River Bathymetry Estimation</h3><p>Better flood prediction</p><span class="more">Read more →</span></div>
           </button>
           <button class="card" data-open="fire-spread" aria-haspopup="dialog">
-            <div class="media"><img src="assets/video/Gif.jpg" alt="" loading="lazy"></div>
+            <div class="media"><img src="Gif.jpg" alt="" loading="lazy"></div>
             <div class="body"><span class="tag">Workshop · BeZero Carbon · 2024</span><h3>Fire Spread Modelling</h3><p>Understanding wildfires</p><span class="more">Read more →</span></div>
           </button>
           <button class="card" data-open="contaminant" aria-haspopup="dialog">
@@ -153,7 +153,7 @@ explore how nonlinear oscillation dynamics may achieve the desired frequency amp
 Witt device using an optimisation technique</strong>.
 Below is the optimisation simulation</p>
 <p><a href="publications.html">See the publication →</a></p>
-        <figure><img src="assets/img/optimisation.png" alt="Optimisation simulation for WITT device" loading="lazy"></figure>
+        <figure><img src="optimisation.png" alt="Optimisation simulation for WITT device" loading="lazy"></figure>
       </div>
     </dialog>
     <dialog class="project" id="bathymetry" aria-labelledby="bathymetry-t">
@@ -170,7 +170,7 @@ can overfit noisy data, the Nelder-Mead method proves more robust and efficient.
 river model highlights the importance of precise parameter calibration. Findings show the
 Nelder-Mead method significantly outperforms nonlinear least squares in noisy data
 environments, enhancing flood prediction accuracy. Below are the simulations.</p>
-        <figure><img src="assets/img/irp.png" alt="Optimisation Simulation for Bathymetry" loading="lazy"></figure>
+        <figure><img src="irp.png" alt="Optimisation Simulation for Bathymetry" loading="lazy"></figure>
       </div>
     </dialog>
     <dialog class="project" id="fire-spread" aria-labelledby="fire-spread-t">
@@ -183,7 +183,7 @@ environments, enhancing flood prediction accuracy. Below are the simulations.</p
 development of a stochastic model to understand the spread of forest fires and the underlying
 causes. I used an agent-based model and real data to tackle this challenge and also used
 Repast(python toolkit) for simulations. You can see the simulations below.</p>
-        <figure><video src="assets/video/Gif.mp4" poster="assets/video/Gif.jpg" controls loop muted playsinline preload="none"></video></figure>
+        <figure><video src="Gif.mp4" poster="Gif.jpg" controls loop muted playsinline preload="none"></video></figure>
       </div>
     </dialog>
     <dialog class="project" id="contaminant" aria-labelledby="contaminant-t">
@@ -218,7 +218,7 @@ challenge.</p>
           <li><a href="index.html">Home</a></li>
           <li><a href="research.html">Research</a></li>
           <li><a href="publications.html">Publications &amp; Talks</a></li>
-          <li><a href="imp/index.html">Innovative Math Program</a></li>
+          <li><a href="imp.html">Innovative Math Program</a></li>
           <li><a href="blog.html">Blog</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
@@ -236,6 +236,6 @@ challenge.</p>
       <div class="copy">© <span data-year>2026</span> Sangeetha Sampath. Created by Sangeetha Sampath.</div>
     </div>
   </footer>
-  <script src="assets/js/site.js"></script>
+  <script src="site.js"></script>
 </body>
 </html>
